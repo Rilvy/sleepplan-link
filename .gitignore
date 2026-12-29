@@ -1,0 +1,17 @@
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.env*
+*.p12
+*.mobileprovision
+*.pem
+*.key
+*.log
+*.sqlite*
+*.m4a
+*.ipa
+.DS_Store
+__pycache__/
+node_modules/

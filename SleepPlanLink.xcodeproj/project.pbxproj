@@ -1,0 +1,232 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		D092FD4CF3750D48B848672E = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Sources/PlanCore/AgreementStore.swift";
+			sourceTree = "<group>";
+		};
+		9456984C6F7841D5F5145A71 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Sources/PlanCore/DemoTransport.swift";
+			sourceTree = "<group>";
+		};
+		E30C44E0340F05F8337E9C68 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Sources/PlanCore/Timeline.swift";
+			sourceTree = "<group>";
+		};
+		3D20555A0EAA06566C507119 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Sources/PlanCore/Transport.swift";
+			sourceTree = "<group>";
+		};
+		027CC535C4660F70ED3F136E = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "iOS/Notifications.swift";
+			sourceTree = "<group>";
+		};
+		2178C8AE005D52FD0D03B899 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "iOS/Runtime.swift";
+			sourceTree = "<group>";
+		};
+		BC281C81CBC66279030E1C42 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "iOS/SleepPlanLinkApp.swift";
+			sourceTree = "<group>";
+		};
+		277BFB08AE68516A2548C015 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "iOS/SleepPlanLinkView.swift";
+			sourceTree = "<group>";
+		};
+		2FE2ABD9450D5A444D15751E = {
+			isa = "PBXBuildFile";
+			fileRef = "D092FD4CF3750D48B848672E";
+		};
+		C6F6AD2B5B96D0181DE7C64E = {
+			isa = "PBXBuildFile";
+			fileRef = "9456984C6F7841D5F5145A71";
+		};
+		C484E15AD43CD74118A38A44 = {
+			isa = "PBXBuildFile";
+			fileRef = "E30C44E0340F05F8337E9C68";
+		};
+		2DD342E6A4A516866EA3EFB1 = {
+			isa = "PBXBuildFile";
+			fileRef = "3D20555A0EAA06566C507119";
+		};
+		5F96A2A5120E4FBD8CCF950C = {
+			isa = "PBXBuildFile";
+			fileRef = "027CC535C4660F70ED3F136E";
+		};
+		6C947335975BCF0194E8FAC8 = {
+			isa = "PBXBuildFile";
+			fileRef = "2178C8AE005D52FD0D03B899";
+		};
+		F03F8D398E363B0C053DC84C = {
+			isa = "PBXBuildFile";
+			fileRef = "BC281C81CBC66279030E1C42";
+		};
+		4D0D991F66B7D79B7520B2D0 = {
+			isa = "PBXBuildFile";
+			fileRef = "277BFB08AE68516A2548C015";
+		};
+		7A62394100019E708617BD6C = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "SleepPlanLink.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		9A2D383D09BF6E7CDA940067 = {
+			isa = "PBXGroup";
+			name = "Products";
+			children = ("7A62394100019E708617BD6C", );
+			sourceTree = "<group>";
+		};
+		0C2203BCFF97666C9D43C723 = {
+			isa = "PBXGroup";
+			children = ("D092FD4CF3750D48B848672E", "9456984C6F7841D5F5145A71", "E30C44E0340F05F8337E9C68", "3D20555A0EAA06566C507119", "027CC535C4660F70ED3F136E", "2178C8AE005D52FD0D03B899", "BC281C81CBC66279030E1C42", "277BFB08AE68516A2548C015", "9A2D383D09BF6E7CDA940067", );
+			sourceTree = "<group>";
+		};
+		1F42FAB170A7D8767D762EF5 = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ("2FE2ABD9450D5A444D15751E", "C6F6AD2B5B96D0181DE7C64E", "C484E15AD43CD74118A38A44", "2DD342E6A4A516866EA3EFB1", "5F96A2A5120E4FBD8CCF950C", "6C947335975BCF0194E8FAC8", "F03F8D398E363B0C053DC84C", "4D0D991F66B7D79B7520B2D0", );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		19E9189AD3EFA3A8D9B197E5 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC4191A80AEE8A5D71E4BBD9 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F4F7528D92AED37F396243E = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.rilvy.sleepplanlink.demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "SleepPlan Link";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				CODE_SIGN_STYLE = "Automatic";
+				MARKETING_VERSION = "0.1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTS_MACCATALYST = "NO";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+		};
+		41E5B94481FE25C962022816 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "org.example.rilvy.sleepplanlink.demo";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				GENERATE_INFOPLIST_FILE = "YES";
+				INFOPLIST_KEY_CFBundleDisplayName = "SleepPlan Link";
+				INFOPLIST_KEY_UILaunchScreen_Generation = "YES";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = "YES";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				CODE_SIGN_STYLE = "Automatic";
+				MARKETING_VERSION = "0.1.0";
+				CURRENT_PROJECT_VERSION = "1";
+				SUPPORTS_MACCATALYST = "NO";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+			};
+		};
+		430D205D2CE1C6FFDCB96A02 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("5F4F7528D92AED37F396243E", "41E5B94481FE25C962022816", );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		8A0088166F387A554C61C057 = {
+			isa = "PBXNativeTarget";
+			name = "SleepPlanLink";
+			productName = "SleepPlanLink";
+			productReference = "7A62394100019E708617BD6C";
+			productType = "com.apple.product-type.application";
+			buildConfigurationList = "430D205D2CE1C6FFDCB96A02";
+			buildPhases = ("1F42FAB170A7D8767D762EF5", "19E9189AD3EFA3A8D9B197E5", "EC4191A80AEE8A5D71E4BBD9", );
+			buildRules = ();
+			dependencies = ();
+		};
+		9CDDEE0A0A7DE205E9CB9B73 = {
+			isa = "XCBuildConfiguration";
+			name = "Debug";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = "YES";
+			};
+		};
+		29F53593CE0E54BEE9660250 = {
+			isa = "XCBuildConfiguration";
+			name = "Release";
+			buildSettings = {
+				SDKROOT = "iphoneos";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				SWIFT_VERSION = "5.0";
+				CLANG_ENABLE_MODULES = "YES";
+				CLANG_ENABLE_OBJC_ARC = "YES";
+				ENABLE_USER_SCRIPT_SANDBOXING = "YES";
+			};
+		};
+		F25295EEEEB148E1E3F9153A = {
+			isa = "XCConfigurationList";
+			buildConfigurations = ("9CDDEE0A0A7DE205E9CB9B73", "29F53593CE0E54BEE9660250", );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		45D94AF897F430A9BF751190 = {
+			isa = "PBXProject";
+			attributes = {
+				LastUpgradeCheck = "1600";
+				BuildIndependentTargetsInParallel = "YES";
+			};
+			buildConfigurationList = "F25295EEEEB148E1E3F9153A";
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = ("en", "Base", "zh-Hans", );
+			mainGroup = "0C2203BCFF97666C9D43C723";
+			productRefGroup = "9A2D383D09BF6E7CDA940067";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = ("8A0088166F387A554C61C057", );
+		};
+	};
+	rootObject = "45D94AF897F430A9BF751190";
+}
